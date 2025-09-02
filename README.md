@@ -19,3 +19,9 @@ git commit -m "asigne el menu"
 
 git add .
 git commit -m "asigne el cuerpo de la pagina"
+
+git add .
+git commit -m "Integrando tailwind a la pagina"
+
+git add .
+git commit -m "add styles"
