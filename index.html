@@ -1,39 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi pagina web</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
+
+<body class="font-sans bg-gray-100 text-gray-900">
     <div>
-        <nav>
-            <a href="#">INICIO</a>
-            <a href="#">SERVICIO</a>
-            <a href="#">NOSOTROS</a>
-            <a href="#">INGRESAR</a>
+        <nav class="bg-blue-500 text-white p-4 shadow-xl">
+            <div class="max-w-7xl mx-auto flex justify-between items-center">
+                <a href="#" class="hover:text-gray-300">INICIO</a>
+                <a href="#" class="hover:text-gray-300">SERVICIO</a>
+                <a href="#" class="hover:text-gray-300">NOSOTROS</a>
+                <a href="#" class="hover:text-gray-300">INGRESAR</a>
+            </div>
         </nav>
     </div>
-    <div>
-        <h1>Titulo Principal de mi pagina</h1>
-        <div>
-            <img src="https://static.vecteezy.com/system/resources/thumbnails/023/056/329/small_2x/programmer-people-working-laptops-or-smartphones-with-ai-artificial-intelligence-software-engineer-coding-on-laptop-computers-with-technology-icons-and-binary-code-big-data-ai-bot-digital-machine-photo.jpg" alt="">
+    <div class="container mx-auto px-4 py-8">
+        <h1 class="text-4xl font-bold text-center mb-8 text-blue-600">Titulo Principal de mi pagina</h1>
+        <div class="mb-8">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/023/056/329/small_2x/programmer-people-working-laptops-or-smartphones-with-ai-artificial-intelligence-software-engineer-coding-on-laptop-computers-with-technology-icons-and-binary-code-big-data-ai-bot-digital-machine-photo.jpg"
+                alt="" class="w-full rounded-lg shadow-xl">
         </div>
-        <div>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis in quo recusandae fugiat voluptatum nam blanditiis repellat. Explicabo exercitationem reprehenderit dolorum, excepturi pariatur animi atque vel, iure reiciendis sit impedit.
-            Aut voluptatum odio fugit aperiam reiciendis, quia optio veritatis, eveniet, numquam porro placeat perspiciatis omnis voluptate error earum blanditiis dolore vero architecto doloribus facilis esse illum cum maxime. Officia, distinctio.
-            Earum, labore blanditiis, quibusdam vel doloribus officia eaque exercitationem voluptas iusto ut recusandae culpa nam distinctio dolore ducimus maiores cumque! Nihil itaque sapiente dolorum vero eius, eveniet adipisci sequi deserunt!
-            Cum obcaecati fugiat, ex explicabo aut repudiandae rerum, quidem ullam quasi, quos labore eius distinctio iusto consequuntur est iure in. Quibusdam pariatur, reiciendis autem maiores error laboriosam magnam consectetur numquam?
-            Hic quaerat modi expedita nemo consectetur maxime sed officia voluptate atque. Fugit odio accusantium dignissimos alias, incidunt mollitia. Exercitationem modi veniam officia. Magni eius, dolorem aspernatur consequuntur labore quis tempore.
-            Temporibus nulla commodi iste officiis dolor distinctio earum tempora voluptate esse totam maiores, qui debitis nam laborum, maxime cupiditate quaerat veritatis provident reprehenderit deleniti aliquid error omnis? Fugit, culpa omnis.
-            Aperiam sunt, ad vitae ut unde maiores saepe natus doloribus corrupti, placeat corporis fugit, esse animi ea pariatur laboriosam est sit molestiae dignissimos rem debitis vel. Nostrum pariatur impedit mollitia?
-            Repellat, perferendis. Error, quisquam voluptatum laboriosam perspiciatis magni quam recusandae quae soluta aspernatur, eum, excepturi minima est non. Et neque cupiditate sunt quidem, modi itaque molestias aperiam corrupti iusto. Odit!
-            Voluptas nam repellendus, at fugit magni doloribus? Enim cum voluptatibus voluptas, aliquam voluptate at quos obcaecati qui. Nihil, quas temporibus perspiciatis libero vitae eum aspernatur quae dolor odit, tempore sapiente!
-            Perspiciatis exercitationem earum, consequuntur culpa id commodi a similique minima. Corrupti fugit expedita consequuntur mollitia, cumque sit asperiores nam facilis culpa sint quod beatae, nesciunt voluptate quibusdam accusamus dolor ex.</p>
+        <div class="bg-white p-6 rounded-lg shadow-xl">
+            <p class="text-lg leading-relaxed text-gray-700">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis in quo recusandae fugiat voluptatum
+                nam blanditiis repellat. Explicabo exercitationem reprehenderit dolorum, excepturi pariatur animi atque
+                vel, iure reiciendis sit impedit.
+                Aut voluptatum odio fugit aperiam reiciendis, quia optio veritatis, eveniet, numquam porro placeat
+                perspiciatis omnis voluptate error earum blanditiis dolore vero architecto doloribus facilis esse illum
+                cum maxime. Officia, distinctio.
+                Earum, labore blanditiis, quibusdam vel doloribus officia eaque exercitationem voluptas iusto ut
+                recusandae culpa nam distinctio dolore ducimus maiores cumque! Nihil itaque sapiente dolorum vero eius,
+                eveniet adipisci sequi deserunt!
+                Cum obcaecati fugiat, ex explicabo aut repudiandae rerum, quidem ullam quasi, quos labore eius
+                distinctio iusto consequuntur est iure in. Quibusdam pariatur, reiciendis autem maiores error laboriosam
+                magnam consectetur numquam?
+                Hic quaerat modi expedita nemo consectetur maxime sed officia voluptate atque. Fugit odio accusantium
+                dignissimos alias, incidunt mollitia. Exercitationem modi veniam officia. Magni eius, dolorem aspernatur
+                consequuntur labore quis tempore.
+                Temporibus nulla commodi iste officiis dolor distinctio earum tempora voluptate esse totam maiores, qui
+                debitis nam laborum, maxime cupiditate quaerat veritatis provident reprehenderit deleniti aliquid error
+                omnis? Fugit, culpa omnis.
+                Aperiam sunt, ad vitae ut unde maiores saepe natus doloribus corrupti, placeat corporis fugit, esse
+                animi ea pariatur laboriosam est sit molestiae dignissimos rem debitis vel. Nostrum pariatur impedit
+                mollitia?
+                Repellat, perferendis. Error, quisquam voluptatum laboriosam perspiciatis magni quam recusandae quae
+                soluta aspernatur, eum, excepturi minima est non. Et neque cupiditate sunt quidem, modi itaque molestias
+                aperiam corrupti iusto. Odit!
+                Voluptas nam repellendus, at fugit magni doloribus? Enim cum voluptatibus voluptas, aliquam voluptate at
+                quos obcaecati qui. Nihil, quas temporibus perspiciatis libero vitae eum aspernatur quae dolor odit,
+                tempore sapiente!
+                Perspiciatis exercitationem earum, consequuntur culpa id commodi a similique minima. Corrupti fugit
+                expedita consequuntur mollitia, cumque sit asperiores nam facilis culpa sint quod beatae, nesciunt
+                voluptate quibusdam accusamus dolor ex.</p>
         </div>
     </div>
-    <div>
-        <h4>@copy; Derechos reservados</h4>
+    <div class="bg-gray-800 text-white py-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h4>&copy; Derechos reservados</h4>
+        </div>
     </div>
 </body>
+
 </html>
