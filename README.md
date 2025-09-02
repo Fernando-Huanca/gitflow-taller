@@ -16,3 +16,6 @@ git branch
 
 git add .
 git commit -m "asigne el menu"
+
+git add .
+git commit -m "asigne el cuerpo de la pagina"
